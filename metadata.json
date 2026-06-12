@@ -1,0 +1,6 @@
+{
+  "name": "The Old Fire Station",
+  "description": "Salford's artisan sourdough bakery, cafe, bar, and on-site craft brewery (Lark Hill Brewery).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
